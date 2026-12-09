@@ -2,6 +2,7 @@
 layout: base
 permalink: /uk/
 lang: uk
+author: "Костянтин Осмоловський"
 ---
 
 [**EN**](https://k-osmolovskyi.github.io/) · **UKR**
